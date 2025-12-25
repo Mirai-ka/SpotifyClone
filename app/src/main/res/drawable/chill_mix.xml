@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Пастельно-голубой фон -->
+    <path
+        android:fillColor="#B0E0E6"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Луна -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,25c10,0 10,15 0,15c10,0 10,-15 0,-15z"/>
+
+    <!-- Звезды -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,30l2,4l4,0l-3,2l2,4l-3,-2l-3,2l2,-4l-3,-2l4,0z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M50,50l1,2l2,0l-1,1l1,2l-1,-1l-1,1l1,-2l-1,-1l2,0z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M85,60l1,2l2,0l-1,1l1,2l-1,-1l-1,1l1,-2l-1,-1l2,0z"/>
+
+    <!-- Волны -->
+    <path
+        android:fillColor="#87CEFA"
+        android:pathData="M20,70h80v6H20z"/>
+    <path
+        android:fillColor="#87CEFA"
+        android:fillAlpha="0.7"
+        android:pathData="M15,76h90v5H15z"/>
+    <path
+        android:fillColor="#87CEFA"
+        android:fillAlpha="0.5"
+        android:pathData="M10,81h100v4H10z"/>
+
+    <!-- Облака -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,45c8,0 8,5 8,5s0,5 -8,5 -8,-5 -8,-5 0,-5 8,-5z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,43c6,0 6,4 6,4s0,4 -6,4 -6,-4 -6,-4 0,-4 6,-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,45c5,0 5,3 5,3s0,3 -5,3 -5,-3 -5,-3 0,-3 5,-3z"/>
+
+    <!-- Плавные волны звука -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M25,85c10,0 20,5 20,5s10,-5 20,-5c10,0 20,5 20,5l-60,10l-60,-10c0,0 10,-5 20,-5z"/>
+
+    <!-- Текст "Chill Mix" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,100h50v4H35z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,105h40v3H40z"/>
+</vector>

@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Фиолетовый градиентный фон -->
+    <path
+        android:fillColor="#8A2BE2"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Большое сердце -->
+    <path
+        android:fillColor="#FF69B4"
+        android:pathData="M40,30c10,-15 20,-10 20,5c0,15 -10,25 -20,35c-10,-10 -20,-20 -20,-35c0,-15 10,-20 20,-5z"/>
+
+    <!-- Контур сердца -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M42,32c8,-12 16,-8 16,3c0,11 -8,19 -16,27c-8,-8 -16,-16 -16,-27c0,-11 8,-15 16,-3z"/>
+
+    <!-- Текст "Liked Songs" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,85h60v4H30z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,90h50v3H35z"/>
+
+    <!-- Музыкальные ноты вокруг -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M25,25c3,0 3,5 3,5s0,5 -3,5 -3,-5 -3,-5 0,-5 3,-5z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M95,35c2,0 2,3 2,3s0,3 -2,3 -2,-3 -2,-3 0,-3 2,-3z"/>
+</vector>

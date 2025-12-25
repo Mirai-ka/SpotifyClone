@@ -1,0 +1,84 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Темно-серый фон -->
+    <path
+        android:fillColor="#2F4F4F"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Гантели -->
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M25,40h12v12H25z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M83,40h12v12H83z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,44h46v4H37z"/>
+
+    <!-- Бегун -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,60h4v20h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,60h4v20h-4z"/>
+
+    <!-- Тело бегуна -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M52,50c4,0 4,4 4,4s0,4 -4,4 -4,-4 -4,-4 0,-4 4,-4z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M64,50c4,0 4,4 4,4s0,4 -4,4 -4,-4 -4,-4 0,-4 4,-4z"/>
+
+    <!-- Руки в движении -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,55h4v10h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,60h4v8h-4z"/>
+
+    <!-- Молния энергии -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M40,30l8,12l-4,6l8,-18l-8,12l-4,-6z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M80,25l6,10l-3,5l6,-15l-6,10l-3,-5z"/>
+
+    <!-- Потоки энергии -->
+    <path
+        android:fillColor="#FF4500"
+        android:fillAlpha="0.6"
+        android:pathData="M35,35h6v25h-6z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:fillAlpha="0.4"
+        android:pathData="M45,30h6v30h-6z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:fillAlpha="0.6"
+        android:pathData="M79,35h6v25h-6z"/>
+
+    <!-- Текст "Workout" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,90h40v4H40z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M45,95h30v3H45z"/>
+
+    <!-- Полоса бега -->
+    <path
+        android:fillColor="#696969"
+        android:pathData="M20,80h80v4H20z"/>
+    <path
+        android:fillColor="#808080"
+        android:pathData="M20,84h80v2H20z"/>
+</vector>

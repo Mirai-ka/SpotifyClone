@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Солнце -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M32,12c4,0 4,4 4,4s0,4 -4,4 -4,-4 -4,-4 0,-4 4,-4z"/>
+
+    <!-- Лучи солнца -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M32,8l0,8l0,-8z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M32,48l0,8l0,-8z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M8,32l8,0l-8,0z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M48,32l8,0l-8,0z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M16,16l6,6l-6,-6z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M48,16l-6,6l6,-6z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M16,48l6,-6l-6,6z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M48,48l-6,-6l6,6z"/>
+
+    <!-- Волны -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M12,44h40v4H12z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M16,48h32v4H16z"/>
+
+    <!-- Пальма -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M52,36h4v16h-4z"/>
+    <path
+        android:fillColor="#228B22"
+        android:pathData="M48,32h12v4H48z"/>
+    <path
+        android:fillColor="#228B22"
+        android:pathData="M50,28h8v4h-8z"/>
+</vector>

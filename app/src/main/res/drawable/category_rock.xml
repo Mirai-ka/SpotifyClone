@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Электрическая гитара -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,24h24v8H20z"/>
+
+    <!-- Гриф гитары -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M44,28h8v4h-8z"/>
+
+    <!-- Струны -->
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M22,26h20v1H22z"/>
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M22,28h20v1H22z"/>
+    <path
+        android:fillColor="#C0C0C0"
+        android:pathData="M22,30h20v1H22z"/>
+
+    <!-- Рок-жест -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,40h8v12h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,40h8v12h-8z"/>
+
+    <!-- Молния -->
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M28,44l4,8l-4,4l4,-12z"/>
+</vector>

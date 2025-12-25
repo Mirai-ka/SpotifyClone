@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Диско-шар -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,16c8,0 8,8 8,8s0,8 -8,8 -8,-8 -8,-8 0,-8 8,-8z"/>
+
+    <!-- Отражающие элементы -->
+    <path
+        android:fillColor="#FF69B4"
+        android:pathData="M26,18h4v4h-4z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M30,22h4v4h-4z"/>
+    <path
+        android:fillColor="#32CD32"
+        android:pathData="M26,26h4v4h-4z"/>
+
+    <!-- Лучи света -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M20,12l12,12l-4,0l-8,-12z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M44,12l-12,12l4,0l8,-12z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M32,8l0,16l0,-8l0,-8z"/>
+
+    <!-- Танцпол -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,40h32v4H16z"/>
+</vector>

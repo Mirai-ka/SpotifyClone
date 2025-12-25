@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Микрофон -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,12c6,0 10,4 10,10v6c0,6 -4,10 -10,10s-10,-4 -10,-10v-6c0,-6 4,-10 10,-10z"/>
+
+    <!-- Стойка микрофона -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,32h4v20h-4z"/>
+
+    <!-- Основание -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,52h16v4H24z"/>
+
+    <!-- Звуковые волны -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M12,28h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M6,24h4v16h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M48,28h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M54,24h4v16h-4z"/>
+</vector>

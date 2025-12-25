@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Зеленый фон -->
+    <path
+        android:fillColor="#32CD32"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Круги -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M30,30h20v20H30z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M40,40h20v20H40z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M50,50h20v20H50z"/>
+
+    <!-- Волны звука 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,75h8v10h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,70h8v15h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,65h8v20h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,70h8v15h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,75h8v10h-8z"/>
+
+    <!-- Цифра 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,25h6v6h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,31h10v6h-10z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,37h6v6h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,43h6v6h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,49h10v6h-10z"/>
+</vector>

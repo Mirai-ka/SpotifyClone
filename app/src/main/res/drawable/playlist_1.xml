@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Голубой фон -->
+    <path
+        android:fillColor="#87CEEB"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Ноты -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,35c5,0 5,10 5,10s0,10 -5,10 -5,-10 -5,-10 0,-10 5,-10z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,40c4,0 4,8 4,8s0,8 -4,8 -4,-8 -4,-8 0,-8 4,-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,45c3,0 3,6 3,6s0,6 -3,6 -3,-6 -3,-6 0,-6 3,-6z"/>
+
+    <!-- Хвостики нот -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,45h10v15H40z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,48h8v12H70z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M88,51h6v9h-6z"/>
+
+    <!-- Волны звука -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M25,75h6v10h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M35,70h6v15h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M45,65h6v20h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M55,70h6v15h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M65,75h6v10h-6z"/>
+
+    <!-- Цифра 1 в круге -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M80,25c8,0 8,8 8,8s0,8 -8,8 -8,-8 -8,-8 0,-8 8,-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,35h2v10h-2z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,35h6v4h-6z"/>
+
+    <!-- Текст "My Playlist" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,100h60v4H30z"/>
+</vector>

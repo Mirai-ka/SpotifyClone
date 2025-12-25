@@ -1,0 +1,7 @@
+<resources>
+    <!-- Стиль для кнопок с градиентом -->
+    <style name="ButtonGradient">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

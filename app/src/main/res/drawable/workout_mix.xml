@@ -1,0 +1,101 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Темно-красный фон -->
+    <path
+        android:fillColor="#8B0000"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Беговая дорожка -->
+    <path
+        android:fillColor="#2F4F4F"
+        android:pathData="M20,60h80v20H20z"/>
+
+    <!-- Разметка дорожки -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,65h70v2H25z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,73h70v2H25z"/>
+
+    <!-- Бегущий человек -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M50,45c4,0 4,4 4,4s0,4 -4,4 -4,-4 -4,-4 0,-4 4,-4z"/>
+
+    <!-- Тело -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M52,49h4v15h-4z"/>
+
+    <!-- Ноги в движении -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M50,64h2v8h-2z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M54,60h2v12h-2z"/>
+
+    <!-- Руки в движении -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M48,52h2v8h-2z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M56,55h2v6h-2z"/>
+
+    <!-- Гантели -->
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M30,40h8v8H30z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M82,35h8v8h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,42h34v2H38z"/>
+
+    <!-- Молнии энергии -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M35,25l5,8l-3,4l5,-12l-5,8l-3,-4z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M85,20l4,6l-2,3l4,-9l-4,6l-2,-3z"/>
+
+    <!-- Потоки пота/энергии -->
+    <path
+        android:fillColor="#00BFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M52,30h2v4h-2z"/>
+    <path
+        android:fillColor="#00BFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M55,28h2v5h-2z"/>
+    <path
+        android:fillColor="#00BFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M58,32h2v3h-2z"/>
+
+    <!-- Текст "Workout Mix" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,90h50v4H35z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M40,95h40v3H40z"/>
+
+    <!-- Полосы скорости -->
+    <path
+        android:fillColor="#FF4500"
+        android:fillAlpha="0.5"
+        android:pathData="M20,85h80v2H20z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:fillAlpha="0.3"
+        android:pathData="M15,88h90v1H15z"/>
+</vector>

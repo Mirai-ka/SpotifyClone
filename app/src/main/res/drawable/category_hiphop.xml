@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Бейсболка -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,20h32v4H16z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,16h24v4H20z"/>
+
+    <!-- Козырек -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,24h24v4H20z"/>
+
+    <!-- Золотая цепь -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M26,32h12v4H26z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M28,36h8v2h-8z"/>
+
+    <!-- Медальон -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M30,38c2,0 2,2 2,2s0,2 -2,2 -2,-2 -2,-2 0,-2 2,-2z"/>
+
+    <!-- Граффити звезда -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,28l2,6l6,0l-5,4l2,6l-5,-4l-5,4l2,-6l-5,-4l6,0z"/>
+</vector>

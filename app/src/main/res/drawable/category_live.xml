@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Сцена -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,40h48v4H8z"/>
+
+    <!-- Прожекторы -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,20h4v20h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,20h4v20h-4z"/>
+
+    <!-- Свет от прожекторов -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M12,40l10,10l-5,0l-5,-10z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M52,40l-10,10l5,0l5,-10z"/>
+
+    <!-- Музыкант -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30h4v10h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,30c4,0 4,4 4,4s0,4 -4,4 -4,-4 -4,-4 0,-4 4,-4z"/>
+
+    <!-- Гитара -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,32h8v2h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,28h2v8h-2z"/>
+</vector>

@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Темно-фиолетовый фон -->
+    <path
+        android:fillColor="#4B0082"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Спираль открытий -->
+    <path
+        android:fillColor="#9370DB"
+        android:strokeColor="#9370DB"
+        android:strokeWidth="2"
+        android:pathData="M60,60c0,10 10,10 10,0c0,-10 -10,-10 -10,0c0,-15 15,-15 15,0c0,15 -15,15 -15,0c0,-20 20,-20 20,0c0,20 -20,20 -20,0"/>
+
+    <!-- Точки на спирали -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,60c1,0 1,1 1,1s0,1 -1,1 -1,-1 -1,-1 0,-1 1,-1z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,50c1,0 1,1 1,1s0,1 -1,1 -1,-1 -1,-1 0,-1 1,-1z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,60c1,0 1,1 1,1s0,1 -1,1 -1,-1 -1,-1 0,-1 1,-1z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,75c1,0 1,1 1,1s0,1 -1,1 -1,-1 -1,-1 0,-1 1,-1z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,60c1,0 1,1 1,1s0,1 -1,1 -1,-1 -1,-1 0,-1 1,-1z"/>
+
+    <!-- Лупа -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M35,35c8,0 8,8 8,8s0,8 -8,8 -8,-8 -8,-8 0,-8 8,-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,45l10,10l-5,5l-10,-10z"/>
+
+    <!-- Текст "Discover Weekly" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,95h80v4H20z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,100h70v3H25z"/>
+</vector>

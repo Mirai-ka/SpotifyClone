@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Круглый серый фон -->
+    <path
+        android:fillColor="#808080"
+        android:pathData="M60,60c30,0 30,30 30,30s0,30 -30,30 -30,-30 -30,-30 0,-30 30,-30z"/>
+
+    <!-- Стилизованное лицо -->
+
+    <!-- Голова -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,45c15,0 15,15 15,15s0,15 -15,15 -15,-15 -15,-15 0,-15 15,-15z"/>
+
+    <!-- Глаза -->
+    <path
+        android:fillColor="#696969"
+        android:pathData="M50,55c3,0 3,3 3,3s0,3 -3,3 -3,-3 -3,-3 0,-3 3,-3z"/>
+    <path
+        android:fillColor="#696969"
+        android:pathData="M70,55c3,0 3,3 3,3s0,3 -3,3 -3,-3 -3,-3 0,-3 3,-3z"/>
+
+    <!-- Улыбка -->
+    <path
+        android:fillColor="#696969"
+        android:pathData="M55,70c5,0 5,2 5,2s0,2 -5,2 -5,-2 -5,-2 0,-2 5,-2z"/>
+
+    <!-- Волосы -->
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M45,40h30v10H45z"/>
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M40,45h40v5H40z"/>
+</vector>

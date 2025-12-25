@@ -1,0 +1,119 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Серый фон -->
+    <path
+        android:fillColor="#808080"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Темно-серый квадрат в центре -->
+    <path
+        android:fillColor="#696969"
+        android:pathData="M20,20h80v80H20z"/>
+
+    <!-- Музыкальные символы -->
+
+    <!-- Нота 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,35c4,0 4,8 4,8s0,8 -4,8 -4,-8 -4,-8 0,-8 4,-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,43h6v12h-6z"/>
+
+    <!-- Нота 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,50c3,0 3,6 3,6s0,6 -3,6 -3,-6 -3,-6 0,-6 3,-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,56h4v9h-4z"/>
+
+    <!-- Нота 3 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,65c2,0 2,4 2,4s0,4 -2,4 -2,-4 -2,-4 0,-4 2,-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,69h2v6h-2z"/>
+
+    <!-- Символ паузы -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,65h4v10h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,65h4v10h-4z"/>
+
+    <!-- Символ воспроизведения -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,75l10,5l-10,5z"/>
+
+    <!-- Волны звука -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M25,25h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M30,23h4v10h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M35,25h4v8h-4z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M81,25h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M86,23h4v10h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M91,25h4v8h-4z"/>
+
+    <!-- Текст "Album" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,95h40v3H40z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,100h30v2H45z"/>
+
+    <!-- Декоративные углы -->
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M10,10h10v2H10z"/>
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M10,10h2v10h-2z"/>
+
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M100,10h10v2h-10z"/>
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M108,10h2v10h-2z"/>
+
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M10,100h10v2H10z"/>
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M10,108h2v10h-2z"/>
+
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M100,108h10v2h-10z"/>
+    <path
+        android:fillColor="#A9A9A9"
+        android:pathData="M108,100h2v10h-2z"/>
+</vector>

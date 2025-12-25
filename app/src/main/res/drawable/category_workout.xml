@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Гантель -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,28h8v8h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,28h8v8h-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,32h8v2h-8z"/>
+
+    <!-- Бегун -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,36h4v12h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,40h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,36c2,0 2,2 2,2s0,2 -2,2 -2,-2 -2,-2 0,-2 2,-2z"/>
+</vector>

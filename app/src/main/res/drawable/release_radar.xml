@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Темно-синий фон -->
+    <path
+        android:fillColor="#000080"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Радарные круги -->
+    <path
+        android:fillColor="#1E90FF"
+        android:fillAlpha="0.3"
+        android:pathData="M20,20h80v80H20z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:fillAlpha="0.2"
+        android:pathData="M10,10h100v100H10z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:fillAlpha="0.1"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Центр радара -->
+    <path
+        android:fillColor="#00BFFF"
+        android:pathData="M55,55h10v10H55z"/>
+
+    <!-- Сканирующая линия -->
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M60,60l40,0l-20,35l-20,-35z"/>
+
+    <!-- Точки на радаре -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M75,35c2,0 2,2 2,2s0,2 -2,2 -2,-2 -2,-2 0,-2 2,-2z"/>
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M35,75c2,0 2,2 2,2s0,2 -2,2 -2,-2 -2,-2 0,-2 2,-2z"/>
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M85,85c2,0 2,2 2,2s0,2 -2,2 -2,-2 -2,-2 0,-2 2,-2z"/>
+
+    <!-- Текст "Release Radar" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,100h70v4H25z"/>
+</vector>

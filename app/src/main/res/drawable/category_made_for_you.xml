@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Голова -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,16c8,0 8,8 8,8s0,8 -8,8 -8,-8 -8,-8 0,-8 8,-8z"/>
+
+    <!-- Тело -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,32h8v16h-8z"/>
+
+    <!-- Руки -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,36h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,36h4v8h-4z"/>
+
+    <!-- Ноги -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,48h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,48h4v8h-4z"/>
+
+    <!-- Сердце -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M28,24c2,0 4,2 4,4c0,2 -2,4 -4,4 -2,0 -4,-2 -4,-4c0,-2 2,-4 4,-4z"/>
+</vector>

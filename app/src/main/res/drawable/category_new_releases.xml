@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Звезда -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,8l4,12l12,0l-10,8l4,12l-10,-8l-10,8l4,-12l-10,-8l12,0z"/>
+
+    <!-- Вспышка -->
+    <path
+        android:fillColor="#FFD700"
+        android:fillAlpha="0.5"
+        android:pathData="M32,16l8,8l-8,8l-8,-8z"/>
+
+    <!-- Круги распространения -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M20,20h24v24H20z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.2"
+        android:pathData="M16,16h32v32H16z"/>
+
+    <!-- Текст "NEW" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,48h4v4h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,46h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,48h4v4h-4z"/>
+</vector>

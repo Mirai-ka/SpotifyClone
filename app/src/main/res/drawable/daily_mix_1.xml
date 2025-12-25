@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Синий фон -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Волны звука 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,40h6v40h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,30h6v50h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,35h6v45h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,25h6v55h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,40h6v40h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,45h6v35h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M92,35h6v45h-6z"/>
+
+    <!-- Цифра 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,75h6v15h-6z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,75h10v6h-10z"/>
+
+    <!-- Текст "Daily Mix" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,100h60v4H30z"/>
+</vector>

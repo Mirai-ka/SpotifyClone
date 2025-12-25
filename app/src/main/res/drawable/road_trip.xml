@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Оранжевый закатный фон -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Горы -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M0,60l40,-30l40,20l40,-40v90H0z"/>
+
+    <!-- Солнце -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M90,20c8,0 8,8 8,8s0,8 -8,8 -8,-8 -8,-8 0,-8 8,-8z"/>
+
+    <!-- Дорога -->
+    <path
+        android:fillColor="#696969"
+        android:pathData="M0,80h120v20H0z"/>
+
+    <!-- Разметка дороги -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,90h20v4H10z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,90h20v4H45z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,90h20v4H80z"/>
+
+    <!-- Автомобиль -->
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M30,70h40v10H30z"/>
+    <path
+        android:fillColor="#1E90FF"
+        android:pathData="M40,65h20v5H40z"/>
+
+    <!-- Колеса -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M35,80c3,0 3,3 3,3s0,3 -3,3 -3,-3 -3,-3 0,-3 3,-3z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M65,80c3,0 3,3 3,3s0,3 -3,3 -3,-3 -3,-3 0,-3 3,-3z"/>
+
+    <!-- Облака -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,30c6,0 6,4 6,4s0,4 -6,4 -6,-4 -6,-4 0,-4 6,-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,28c4,0 4,3 4,3s0,3 -4,3 -4,-3 -4,-3 0,-3 4,-3z"/>
+
+    <!-- Текст "Road Trip" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,45h40v4H40z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,50h30v3H45z"/>
+</vector>

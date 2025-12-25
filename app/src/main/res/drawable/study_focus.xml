@@ -1,0 +1,100 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Темно-синий фон для концентрации -->
+    <path
+        android:fillColor="#191970"
+        android:pathData="M0,0h120v120H0z"/>
+
+    <!-- Книга -->
+    <path
+        android:fillColor="#4B0082"
+        android:pathData="M35,30h50v60H35z"/>
+
+    <!-- Страницы книги -->
+    <path
+        android:fillColor="#6A5ACD"
+        android:pathData="M40,35h40v50H40z"/>
+
+    <!-- Текст на страницах -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,45h30v2H45z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,50h25v2H45z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,55h35v2H45z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,60h28v2H45z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,65h32v2H45z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,70h26v2H45z"/>
+
+    <!-- Лампочка идеи -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,25c5,0 5,5 5,5s0,5 -5,5 -5,-5 -5,-5 0,-5 5,-5z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M72,30h2v8h-2z"/>
+
+    <!-- Лучи света от лампочки -->
+    <path
+        android:fillColor="#FFD700"
+        android:fillAlpha="0.4"
+        android:pathData="M65,20l5,5l-3,3l5,-8l-5,5l-3,-3z"/>
+    <path
+        android:fillColor="#FFD700"
+        android:fillAlpha="0.4"
+        android:pathData="M75,20l-5,5l3,3l-5,-8l5,5l3,-3z"/>
+
+    <!-- Часы -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,70c4,0 4,4 4,4s0,4 -4,4 -4,-4 -4,-4 0,-4 4,-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,70h2v4h-2z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,72l2,2l-2,0z"/>
+
+    <!-- Плавные волны звука для фокуса -->
+    <path
+        android:fillColor="#9370DB"
+        android:fillAlpha="0.3"
+        android:pathData="M20,90h6v10h-6z"/>
+    <path
+        android:fillColor="#9370DB"
+        android:fillAlpha="0.4"
+        android:pathData="M30,88h6v12h-6z"/>
+    <path
+        android:fillColor="#9370DB"
+        android:fillAlpha="0.5"
+        android:pathData="M40,85h6v15h-6z"/>
+    <path
+        android:fillColor="#9370DB"
+        android:fillAlpha="0.4"
+        android:pathData="M50,88h6v12h-6z"/>
+    <path
+        android:fillColor="#9370DB"
+        android:fillAlpha="0.3"
+        android:pathData="M60,90h6v10h-6z"/>
+
+    <!-- Текст "Study Focus" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,100h50v4H35z"/>
+    <path
+        android:fillColor="#9370DB"
+        android:pathData="M40,105h40v3H40z"/>
+</vector>
